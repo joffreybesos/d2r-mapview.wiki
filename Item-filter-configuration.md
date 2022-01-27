@@ -70,8 +70,10 @@ You can then add 'RareStuff' to the list of 'enabledAlerts' at the top of the fi
 
 3. `items`: here you can list which items to match. (refer to the list below)  
 Each item needs to be on it's own line starting with a `-`  
-If you want an item with a certain number of sockets, simply add a comma and the number of sockets e.g. `- Mage Plate, 3`  
-If you want to match multiple socket amounts for a single item simply define the item twice e.g. `- Monarch, 3` `- Monarch, 4`  
+If you want an item with a certain number of sockets, simply add a comma and the number of sockets  
+e.g. `- Mage Plate, 3`  
+If you want to match multiple socket amounts for a single item simply define the item twice  
+e.g. `- Monarch, 3` `- Monarch, 4`  
 
 4. `color`: the color of the alert as it appears on the map
 5. `soundeffect`: the filename of a sound effect that you may want to include (optional)
