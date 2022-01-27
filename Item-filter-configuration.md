@@ -77,7 +77,7 @@ If you want to match multiple socket amounts for a single item simply define the
 
 
 
-## Valid Items
+## Full list of items
 <details>
   <summary>Click here to show full list of items</summary>
 - Hand Axe<br/>
