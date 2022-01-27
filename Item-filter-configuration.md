@@ -49,6 +49,7 @@ For example, you could add this text at the bottom of the yaml file, which would
 		- Coronet
 		- Circlet
 	color: FFFF00
+	soundeffect: rare.wav
 	speak: false
 ```
 You can then add 'RareStuff' to the list of 'enabledAlerts' at the top of the file.
