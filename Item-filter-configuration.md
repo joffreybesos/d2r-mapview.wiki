@@ -21,7 +21,7 @@ In the above example, `quality` has a child list of 2 items - `Normal` and `Rare
 A list can be 1 or more in length, each item being on their own list.  
 
 
-## Basic structure
+## File structure
 When defining the filter filter, everything is grouped into 'alerts', each 'alert' is looking for a different item or group of items.  
 An alert can have it's own color and sound effect. So you would have 1 alert for runes, 1 alert for charms and so on but you can set a different sound effect for each alert.
 
@@ -31,7 +31,7 @@ In the defined alerts section under `Alerts:` you can name and configure any ite
 Each alert can have it's own color in how it shows on the map, plus a unique sound effect (optional).
 
 
-## Defining an alert
+## Adding a new alert
 
 The default `itemfilter.yaml` comes with 8 or so alerts already configured. You can easily add additional alerts to this list.
 You just need to add a new child under `Alerts:` with any free text alert name.
@@ -54,6 +54,7 @@ For example, you could add this text at the bottom of the yaml file, which would
 ```
 You can then add 'RareStuff' to the list of 'enabledAlerts' at the top of the file.
 
+## Alert structure
 
 1. `<AlertName>:`  This can be whatever you want to label your alert, cannot contain spaces and must not be a duplicate.  
 
