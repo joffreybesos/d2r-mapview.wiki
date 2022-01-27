@@ -16,7 +16,7 @@ You don't have to compile anything or install any additional tools. Just downloa
 
 **What is the 'map server'?**  
 
-I offer a free to use map server available to all however it needs to be shut down in the coming weeks due to lack of funds.
+I offer a free to use map server available to all however it needs to be shut down in the coming weeks due to lack of funds and interest in supporting it.
 However you can very easily run your own map server by following this guide:
 <https://github.com/joffreybesos/d2-mapserver/blob/master/INSTALLATION.md>
 
