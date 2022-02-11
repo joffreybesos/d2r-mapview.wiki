@@ -33,8 +33,8 @@ If the above URL shows a map image, then your server is working correctly!
 ## Setup the map hack (d2r-map.exe)
 
 1. Download the latest version <https://github.com/joffreybesos/d2r-mapview/releases/latest>
-2. **IMPORTANT**: Save `d2r-map.exe` to the same folder as your `d2-mapserver.exe`**
-Note: With d2-map v2.5.8 you no longer need to configure `settings.ini`
+2. **IMPORTANT**: Save `d2r-map.exe` to the same folder as your `d2-mapserver.exe`**  
+Note: With d2-map v2.5.8 you no longer need to configure `settings.ini`  
 3. Launch D2 Resurrected
 4. Run the `d2r-map.exe` executable
 5. Press Ctrl+O in game for options and Ctrl+H for help.
