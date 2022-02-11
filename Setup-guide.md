@@ -14,7 +14,7 @@ There are two ways to run the map server, the easy way (this page) or using dock
     Your files should look like this:  
 ![gamefiles](https://user-images.githubusercontent.com/93067706/153535476-125b8e9d-87b8-4968-95ff-40b86d8d3833.png)
 
-- Double click the `startserver.bat` batch file (you should only have to run this once ever)
+- Double click the `startserver.bat` batch file (you should only have to run this _once_ ever)
 - Click yes to allow for admin privileges
 - Double click the `d2-mapserver.exe` to launch the server.
 
