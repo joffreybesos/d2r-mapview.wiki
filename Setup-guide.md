@@ -1,0 +1,61 @@
+# Setting up from scratch
+
+This maphack has two programs - a map server (d2-mapserver.exe), and the map hack itself (d2r-map.exe).
+You can host the mapserver on a different machine if you wish, but otherwise it's just a program that runs in the background.
+
+There are two ways to run the map server, the easy way (this page) or using docker, see [DOCKERSERVER.md](./DOCKERSERVER.md)
+
+## Map server
+
+- Download the `d2-mapserver-vxxx.zip` from https://github.com/joffreybesos/d2-mapserver/releases/latest
+- Extract the zip file to it's own folder.
+- Download the D2 LoD game files - [zip download link](https://mega.nz/file/AhNDgIYY#fGM0RqANpqICodEARRToXbAXt1Yp3JVz5Dk1M8XlZNI).
+- Extract the zip file in your `d2-mapserver` folder, it should create a new folder called `game`
+    Your files should look like this:  
+    ![](gamefiles.png)  
+- Double click the `startserver.bat` batch file and wait for it to disappear
+- Click yes to allow for admin privileges
+- Double click the `d2-mapserver.exe` to launch the server
+
+If you get this prompt, just click 'Allow access'  
+![](firewall.png)  
+
+You should see a window popup with the text `Running on http://localhost:3002`  
+If you see this then the map server is running.  
+Minimize this window and let it run in the background.
+
+You should then be able to access this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
+If you open this URL in your browser and see a game map appear, then your server is working correctly!
+
+## Setup the map hack
+
+1. Download the latest version <https://github.com/joffreybesos/d2r-mapview/releases/latest>
+2. **IMPORTANT**: Save `d2r-map.exe` to the same folder as your `d2-mapserver.exe`**
+NOte: With d2-map v2.5.8 you no longer need to configure `settings.ini`
+3. Launch D2 Resurrected
+4. Run the `d2r-map.exe` executable
+
+If your mapserver isn't running, then d2r-map should launch it for you.
+
+## Troubleshooting
+
+If the window quickly pops up and disappears straight away, try running `d2-mapserver.exe` from the cmd prompt.
+That will give you a more detailed error message.
+
+Run the `serversetup.bat` file again, it will clear any temp files.
+
+If you continually have problems, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)
+
+### Error messages
+
+1. `"Did not find the Diablo 2 LoD files in the expected location"`
+    This means you may have extracted the D2 LOD files incorrectly. In the zip file, the folder is called `Diablo II 1.13c` but it should be `game`
+3. `"Error: listen EADDRINUSE: address already in use :::3002"`
+    This means you have another instance of the map server running, or some other process using that port on your PC.
+    Either kills the other instance of the map server, or use a different port with `set PORT=3003`
+2. `"Did not find static files in build folder"` or
+3. `"Did not find ./bin/d2-map.exe files"`
+    This means somehow those files are missing, restore them from the original zip file
+4. `"Server error generating map"`
+    If you get this in the browser when testing the server, look at the map server window for more information.
+    It's likely a problem with your D2 game files.
