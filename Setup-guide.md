@@ -12,7 +12,8 @@ There are two ways to run the map server, the easy way (this page) or using dock
 - Download the D2 LoD game files - [zip download link](https://mega.nz/file/AhNDgIYY#fGM0RqANpqICodEARRToXbAXt1Yp3JVz5Dk1M8XlZNI).
 - Extract the zip file in your `d2-mapserver` folder, it should create a new folder called `game`
     Your files should look like this:  
-    ![](gamefiles.png)  
+![gamefiles](https://user-images.githubusercontent.com/93067706/153535476-125b8e9d-87b8-4968-95ff-40b86d8d3833.png)
+
 - Double click the `startserver.bat` batch file and wait for it to disappear
 - Click yes to allow for admin privileges
 - Double click the `d2-mapserver.exe` to launch the server
