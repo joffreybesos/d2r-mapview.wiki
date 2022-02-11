@@ -25,12 +25,11 @@ You should see a window popup with the text `Running on http://localhost:3002`
 ![image](https://user-images.githubusercontent.com/93067706/153535861-83e6a6e6-edb0-4444-b981-db0137368110.png)
 
 If you see the above window then the map server is running.  
-Minimize this window and let it run in the background.
-
 To verify the mapserver is working, open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
 If the above URL shows a map image, then your server is working correctly!
 
-In future you shouldn't need to launch `d2-mapserver.exe` yourself, the map hack itself will do that for you in the background.
+You can close this window now, each time you run the d2r-map.exe map hack, this map server will be launched automatically in the background.
+If the mapserver is already running when d2r-map is launched, then that mapserver instance will be used.
 
 ## Setup the map hack (d2r-map.exe)
 
