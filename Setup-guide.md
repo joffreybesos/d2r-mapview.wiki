@@ -14,9 +14,9 @@ There are two ways to run the map server, the easy way (this page) or using dock
     Your files should look like this:  
 ![gamefiles](https://user-images.githubusercontent.com/93067706/153535476-125b8e9d-87b8-4968-95ff-40b86d8d3833.png)
 
-- Double click the `startserver.bat` batch file and wait for it to disappear
+- Double click the `startserver.bat` batch file (you should only have to run this once ever)
 - Click yes to allow for admin privileges
-- Double click the `d2-mapserver.exe` to launch the server
+- Double click the `d2-mapserver.exe` to launch the server.
 
 If you get this prompt, just click 'Allow access'  
 ![firewall](https://user-images.githubusercontent.com/93067706/153535543-743f28e3-a643-44ac-8ec4-fa13405178df.png)
@@ -29,6 +29,8 @@ Minimize this window and let it run in the background.
 
 To verify the mapserver is working, open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
 If the above URL shows a map image, then your server is working correctly!
+
+In future you shouldn't need to launch `d2-mapserver.exe` yourself, the map hack itself will do that for you in the background.
 
 ## Setup the map hack (d2r-map.exe)
 
