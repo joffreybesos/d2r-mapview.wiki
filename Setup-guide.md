@@ -24,25 +24,26 @@ If you get this prompt, just click 'Allow access'
 You should see a window popup with the text `Running on http://localhost:3002`  
 ![image](https://user-images.githubusercontent.com/93067706/153535861-83e6a6e6-edb0-4444-b981-db0137368110.png)
 
-If you see this then the map server is running.  
+If you see the above window then the map server is running.  
 Minimize this window and let it run in the background.
 
-You should then be able to access this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
-If you open this URL in your browser and see a game map appear, then your server is working correctly!
+To verify the mapserver is working, open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
+If the above URL shows a map image, then your server is working correctly!
 
 ## Setup the map hack
 
 1. Download the latest version <https://github.com/joffreybesos/d2r-mapview/releases/latest>
 2. **IMPORTANT**: Save `d2r-map.exe` to the same folder as your `d2-mapserver.exe`**
-NOte: With d2-map v2.5.8 you no longer need to configure `settings.ini`
+Note: With d2-map v2.5.8 you no longer need to configure `settings.ini`
 3. Launch D2 Resurrected
 4. Run the `d2r-map.exe` executable
+5. Press Ctrl+O in game for options and Ctrl+H for help.
 
 If your mapserver isn't running, then d2r-map should launch it for you.
 
 ## Troubleshooting
 
-If the window quickly pops up and disappears straight away, try running `d2-mapserver.exe` from the cmd prompt.
+If the mapserver window quickly pops up and disappears straight away, try running `d2-mapserver.exe` from the cmd prompt.
 That will give you a more detailed error message.
 
 Run the `serversetup.bat` file again, it will clear any temp files.
