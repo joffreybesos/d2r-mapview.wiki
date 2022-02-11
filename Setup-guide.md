@@ -19,7 +19,7 @@ There are two ways to run the map server, the easy way (this page) or using dock
 - Double click the `d2-mapserver.exe` to launch the server
 
 If you get this prompt, just click 'Allow access'  
-![](firewall.png)  
+![firewall](https://user-images.githubusercontent.com/93067706/153535543-743f28e3-a643-44ac-8ec4-fa13405178df.png)
 
 You should see a window popup with the text `Running on http://localhost:3002`  
 If you see this then the map server is running.  
