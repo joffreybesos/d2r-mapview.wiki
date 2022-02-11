@@ -5,7 +5,7 @@ You can host the mapserver on a different machine if you wish, but otherwise it'
 
 There are two ways to run the map server, the easy way (this page) or using docker, see [DOCKERSERVER.md](./DOCKERSERVER.md)
 
-## Setup Map server d2-mapserver.exe
+## Setup map server (d2-mapserver.exe)
 
 - Download the `d2-mapserver-vxxx.zip` from https://github.com/joffreybesos/d2-mapserver/releases/latest
 - Extract the zip file to it's own folder.
@@ -30,7 +30,7 @@ Minimize this window and let it run in the background.
 To verify the mapserver is working, open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
 If the above URL shows a map image, then your server is working correctly!
 
-## Setup the map hack d2r-map.exe
+## Setup the map hack (d2r-map.exe)
 
 1. Download the latest version <https://github.com/joffreybesos/d2r-mapview/releases/latest>
 2. **IMPORTANT**: Save `d2r-map.exe` to the same folder as your `d2-mapserver.exe`**
