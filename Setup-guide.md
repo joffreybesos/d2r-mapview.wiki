@@ -22,6 +22,8 @@ If you get this prompt, just click 'Allow access'
 ![firewall](https://user-images.githubusercontent.com/93067706/153535543-743f28e3-a643-44ac-8ec4-fa13405178df.png)
 
 You should see a window popup with the text `Running on http://localhost:3002`  
+![image](https://user-images.githubusercontent.com/93067706/153535861-83e6a6e6-edb0-4444-b981-db0137368110.png)
+
 If you see this then the map server is running.  
 Minimize this window and let it run in the background.
 
