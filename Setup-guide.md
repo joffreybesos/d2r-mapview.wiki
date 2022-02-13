@@ -3,7 +3,7 @@
 This maphack has two programs - a map server (d2-mapserver.exe), and the map hack itself (d2r-map.exe).
 You can host the mapserver on a different machine if you wish, but otherwise it's just a program that runs in the background.
 
-There are two ways to run the map server, the easy way (this page) or using docker, see [DOCKERSERVER.md](./DOCKERSERVER.md)
+There are two ways to run the map server, the easy way (this page) or using docker, see [DOCKERSERVER.md](https://github.com/joffreybesos/d2-mapserver/blob/master/DOCKERSERVER.md)
 
 ## Setup map server (d2-mapserver.exe)
 
