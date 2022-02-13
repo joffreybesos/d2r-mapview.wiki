@@ -74,10 +74,13 @@ If you want an item with a certain number of sockets, simply add a comma and the
 e.g. `- Mage Plate, 3`  
 If you want to match multiple socket amounts for a single item simply define the item for each number of sockets
 e.g. `- Monarch, 3` `- Monarch, 4`  
-
-4. `color`: the color of the alert as it appears on the map
-5. `soundeffect`: the filename of a sound effect that you may want to include (optional)
-6. `speak`: true/false, if you leave this out then true is assumed. But you can set to false if you want to suppress text to speech for that alert.
+4. `ignoreidentified`: true/false - will ignore any item that has been identified
+5. `ignoreunidentified`: true/false - will ignore any item that hasn't been identified
+6. `ignoreethereal`: true/false - will ignore any ethereal items
+7. `onlyethereal`: true/false - will ignore any non-ethereal items
+8. `color`: the color of the alert as it appears on the map
+9. `soundeffect`: the filename of a sound effect that you may want to include (optional)
+10. `speak`: true/false, if you leave this out then true is assumed. But you can set to false if you want to suppress text to speech for that alert.10
 
 
 
