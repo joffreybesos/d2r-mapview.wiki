@@ -12,6 +12,8 @@ Simply:
 The map server should start in the background for you (it may take 30 seconds or so). If you get an error message try re-running d2r-map.exe
 If this didn't work for you, follow the more detailed guide below.
 
+If you have any problems in future you can run `serversetup.bat` again which will clear out any temp files.
+
 # Setting up from scratch
 
 This maphack has two programs - a map server (d2-mapserver.exe), and the map hack itself (d2r-map.exe).
