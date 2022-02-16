@@ -73,7 +73,12 @@ Each item needs to be on it's own line starting with a `-`
 If you want an item with a certain number of sockets, simply add a comma and the number of sockets  
 e.g. `- Mage Plate, 3`  
 If you want to match multiple socket amounts for a single item simply define the item for each number of sockets
-e.g. `- Monarch, 3` `- Monarch, 4`  
+e.g.  
+`- Monarch, 0`  
+`- Monarch, 3`  
+`- Monarch, 4`  
+The above example will match on 0, 3, and 4 socketed Monarchs
+
 4. `ignoreidentified`: true/false - will ignore any item that has been identified
 5. `ignoreunidentified`: true/false - will ignore any item that hasn't been identified
 6. `ignoreethereal`: true/false - will ignore any ethereal items
