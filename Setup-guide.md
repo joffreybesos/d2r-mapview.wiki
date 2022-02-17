@@ -6,11 +6,11 @@ https://mega.nz/file/og1AxKIQ#D6qZulivi3JpOaPA-nmlkV4_P73mS2wpBUJxhjikn3A
 Simply:
 1. Download and unzip the above link to a folder on your PC
 2. Run `serversetup.bat` (only need to run server setup batch file once)
-3. Run `d2-mapserver.exe`
+3. Run `d2-mapserver.exe` to start the map server
 4. Launch D2R
-5. Run `d2r-map-v2.x.x.exe`
+5. Run `d2r-map-v2.x.x.exe` to start the map hack
 
-The map server should start in the background for you (it may take 30 seconds or so). If you get an error message try re-running d2r-map.exe
+If you get an error message saying it could not connect to the server try re-running d2r-map.exe
 If this didn't work for you, follow the more detailed guide below.
 
 If you have any problems in future you can run `serversetup.bat` again which will clear out any temp files.
