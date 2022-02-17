@@ -6,8 +6,9 @@ https://mega.nz/file/og1AxKIQ#D6qZulivi3JpOaPA-nmlkV4_P73mS2wpBUJxhjikn3A
 Simply:
 1. Download and unzip the above link to a folder on your PC
 2. Run `serversetup.bat` (only need to run server setup batch file once)
-3. Launch D2R
-4. Run `d2r-map-v2.6.0.exe`
+3. Run `d2-mapserver.exe`
+4. Launch D2R
+5. Run `d2r-map-v2.x.x.exe`
 
 The map server should start in the background for you (it may take 30 seconds or so). If you get an error message try re-running d2r-map.exe
 If this didn't work for you, follow the more detailed guide below.
