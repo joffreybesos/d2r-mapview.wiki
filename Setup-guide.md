@@ -66,6 +66,11 @@ That will give you a more detailed error message.
 
 Run the `serversetup.bat` file again, it will clear any temp files.
 
+Open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
+If a map appears then you map server is working.  
+If you get a timeout error then there's a problem with your d2-mapserver.  
+Try re-running `d2-mapserver.exe` and see if any errors are listed in the black window that pops up.
+
 If you continually have problems, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)
 
 ### Error messages
