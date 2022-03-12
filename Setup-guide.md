@@ -8,7 +8,7 @@ Simply:
 2. Run `serversetup.bat` (only need to run server setup batch file once)
 3. Run `d2-mapserver.exe` to start the map server
 4. Launch D2R
-5. Run `d2r-map-v2.x.x.exe` (which is in the same folder and `d2-mapserver.exe`) to start the map hack
+5. Run `d2r-map-v2.x.x.exe` (which is in the same folder as `d2-mapserver.exe`) to start the map hack
 
 If you get an error message saying it could not connect to the server try re-running d2r-map.exe
 If this didn't work for you, follow the more detailed guide below.
