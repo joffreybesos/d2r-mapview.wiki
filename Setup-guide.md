@@ -61,28 +61,43 @@ If your mapserver isn't running, then d2r-map should launch it for you.
 
 ## Troubleshooting
 
-If the mapserver window quickly pops up and disappears straight away, try running `d2-mapserver.exe` from the cmd prompt.
+### Error messages from `d2r-map.exe`
+
+1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
+
+It means there's a problem with your d2-mapserver, try opening a command prompt and running d2-mapserver that way.  
 That will give you a more detailed error message.
 
+2. I get an error message `Public server is down permanently, please remove from settings.ini`
+
+You are still configured to use the old public map server which has been taken down.  
+Delete your `settings.ini` file and try again.
+
+3. I had the error `Could also not find d2-mapserver.exe to launch server`
+
+Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please follow the setup instructions closer.
+
+4. `Timed out reading map from map server`
+
+Check that your map server is running by visiting <http://localhost:3002/v1/map/12345/2/117/image>   
+If you see a map image show up in your browser, then your map server is working.  
+If you don't then you need to get `d2-mapserver.exe` working.  
+Try re-running `d2-mapserver.exe` and see if any errors are listed in the black window that pops up.  
 Run the `serversetup.bat` file again, it will clear any temp files.
 
-Open this URL in your browser <http://localhost:3002/v1/map/12345/2/117/image>  
-If a map appears then you map server is working.  
-If you get a timeout error then there's a problem with your d2-mapserver.  
-Try re-running `d2-mapserver.exe` and see if any errors are listed in the black window that pops up.
+### Error messages running `d2-mapserver.exe`
 
-If you continually have problems, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)
-
-### Error messages
+If you continually have problems, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)  
+Docker will run slower and isn't the recommended choice but it is more reliable.
 
 1. `"Did not find the Diablo 2 LoD files in the expected location"`
     This means you may have extracted the D2 LOD files incorrectly. In the zip file, the folder is called `Diablo II 1.13c` but it should be `game`
-3. `"Error: listen EADDRINUSE: address already in use :::3002"`
+2. `"Error: listen EADDRINUSE: address already in use :::3002"`
     This means you have another instance of the map server running, or some other process using that port on your PC.
     Either kills the other instance of the map server, or use a different port with `set PORT=3003`
-2. `"Did not find static files in build folder"` or
-3. `"Did not find ./bin/d2-map.exe files"`
+3. `"Did not find static files in build folder"` or
+4. `"Did not find ./bin/d2-map.exe files"`
     This means somehow those files are missing, restore them from the original zip file
-4. `"Server error generating map"`
+5. `"Server error generating map"`
     If you get this in the browser when testing the server, look at the map server window for more information.
     It's likely a problem with your D2 game files.
