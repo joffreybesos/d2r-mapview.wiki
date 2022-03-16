@@ -88,17 +88,39 @@ Run the `serversetup.bat` file again, it will clear any temp files.
 
 ### Error messages running `d2-mapserver.exe`
 
-If you continually have problems, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)  
-Docker will run slower and isn't the recommended choice but it is more reliable.
+1. Error at startup:  
+	If you get the error log below, this is a problem with Windows Defender. 
+	You can fix this by adding the d2-mapserver folder as an exception in Windows Security and then restarting your computer.
+	```
+	D2-mapserver beta v10 launching...
+	Cleaning up cache files...
+	Running test: bin/d2-map.exe D:\D2RMH\game --seed 12345 --difficulty 1 --map 1
+	Error generating map, here is a raw dump of the logs:
+	{"level":30,"time":1647382824018,"source":"map/main.c:91","msg":"Cli:Start","version":"","hash":""}
+	{"level":20,"time":1647382824018,"source":"map/main.c:124","msg":"Cli:Arg","game":"D:/D2RMH/game"}
+	{"level":20,"time":1647382824018,"source":"map/main.c:105","msg":"Cli:Arg","seed": "0x003039"}
+	{"level":20,"time":1647382824018,"source":"map/main.c:109","msg":"Cli:Arg","difficulty":1}
+	{"level":20,"time":1647382824018,"source":"map/main.c:113","msg":"Cli:Arg","mapId":1}
+	{"level":20,"time":1647382824018,"source":"map/d2_client.c:146","msg":"Init:Dll","path":"D:/D2RMH/game"}
+	{"level":30,"time":1647382824018,"source":"map/d2_client.c:161","msg":"Init:Game","version":"","path":"D:/D2RMH/game/"}
+	{"level":20,"time":1647382824047,"source":"map/d2_client.c:166","msg":"Init:Offsets:Defined"}
+	{"level":20,"time":1647382824049,"source":"map/d2_client.c:127","msg":"Init:Dll:Done","dll":"Fog.dll"}
+	{"level":50,"time":1647382824063,"source":"map/d2_client.c:131","msg":"InitFailed","dll":"D2Win.dll"}
+	{"level":20,"time":1647382824063,"source":"map/d2_client.c:133","msg":"Init:Dll:Done","dll":"D2Win.dll"}
+	{"level":20,"time":1647382824075,"source":"map/d2_client.c:137","msg":"Init:Dll:Done","dll":"D2Lang.dll"}
+	```  
 
-1. `"Did not find the Diablo 2 LoD files in the expected location"`
+2. `"Did not find the Diablo 2 LoD files in the expected location"`
     This means you may have extracted the D2 LOD files incorrectly. In the zip file, the folder is called `Diablo II 1.13c` but it should be `game`
-2. `"Error: listen EADDRINUSE: address already in use :::3002"`
+3. `"Error: listen EADDRINUSE: address already in use :::3002"`
     This means you have another instance of the map server running, or some other process using that port on your PC.
     Either kills the other instance of the map server, or use a different port with `set PORT=3003`
-3. `"Did not find static files in build folder"` or
-4. `"Did not find ./bin/d2-map.exe files"`
+4. `"Did not find static files in build folder"` or
+5. `"Did not find ./bin/d2-map.exe files"`
     This means somehow those files are missing, restore them from the original zip file
-5. `"Server error generating map"`
+6. `"Server error generating map"`
     If you get this in the browser when testing the server, look at the map server window for more information.
     It's likely a problem with your D2 game files.
+
+If you continually have problems with d2-mapserver, then you can try running the server with docker, see this guide: [DOCKERSERVER.md](./DOCKERSERVER.md)  
+Docker will run slower and isn't the recommended choice but it is more reliable.
