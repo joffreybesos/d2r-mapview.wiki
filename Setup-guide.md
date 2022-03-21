@@ -1,3 +1,5 @@
+If you have paid for this maphack you have been scammed!
+
 # Quick start
 
 I've created a zip file with _all_ the files you need in one bundle - the MH, map server and D2 LoD files.
