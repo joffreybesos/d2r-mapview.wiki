@@ -1,4 +1,13 @@
+The item filter works by 'alerts', so each alert has it's own set of rules and configuration options.    
+Each alert will have it's own color, whether or not to use text to speech, a unique sound effect etc.  
+One alert might be just for runes, another just for base items etc.  
+A lot already come preconfigured, but adding a new one is easy.  
 
+To define a new alert you need to do two things:  
+- Define a new alert under `Alert:` conforming to valid YAML file structure and spacing  
+- Add your new alert to the list of active alerts at the top of the file  
+
+If you open your itemfilter.yml file that comes with your MH, you can see comments inside guiding you.  
 
 ## Understanding YAML
 
