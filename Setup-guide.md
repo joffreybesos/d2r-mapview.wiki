@@ -112,7 +112,7 @@ Run the `serversetup.bat` file again, it will clear any temp files.
 	{"level":20,"time":1647382824075,"source":"map/d2_client.c:137","msg":"Init:Dll:Done","dll":"D2Lang.dll"}
 	```  
 2. A slightly different error at startup:  
-	If you get the error log below, this is a problem with _*Diablo 2 Lord of Destruction game files*_  
+	If you get the error log below, this is a problem with _*Diablo 2 Lord of Destruction game files*_
         ```
         ERROR: Error generating map data, here is a raw dump of the logs:
         {"level":30,"time":1649110154213,"source":"map/main.c:91","msg":"Cli:Start","version":"","hash":""}
