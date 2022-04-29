@@ -9,14 +9,10 @@ https://www.mediafire.com/file/7w3wl2ygirmf138/d2-mapserver-v11-full.zip/file (m
 Simply:
 1. Unzip to a folder on your PC, make sure the path does not have non-english characters
 2. Run `serversetup.bat` (only need to do once ever)
-3. Run `d2-mapserver.exe` wait for it to say `Running http://localhost:3002` 
+3. Run `d2-mapserver.exe` and wait for it to say `Running http://localhost:3002`, but if a window just flashes, [follow this guide instead](https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code)
 4. Launch D2R
-5. Start a game with any _offline_ character.
 6. Run `d2r-map-v2.8.0-BETA.exe`
-7. The map hack should appear in your offline game.
-7. Exit your offline game session and now the MH should work online.
 
-If you get an error message saying it could not connect to the server try running d2-mapserver.exe on it's own.
 If you are still having problems share your log.txt in the #help channel on discord.
 
 # Setting up from scratch
