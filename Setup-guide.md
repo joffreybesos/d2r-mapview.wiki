@@ -3,19 +3,21 @@ If you have paid for this maphack you have been scammed!
 # Quick start
 
 I've created a zip file with _all_ the files you need in one bundle - the MH, map server and D2 LoD files.
-https://mega.nz/file/og1AxKIQ#D6qZulivi3JpOaPA-nmlkV4_P73mS2wpBUJxhjikn3A
+https://mega.nz/file/Q5MniDjA#4CTpOF3TYsD8AgnTSrkAuPezHmMkh4DguSTobYCGOTk
+https://www.mediafire.com/file/7w3wl2ygirmf138/d2-mapserver-v11-full.zip/file (mirror)
 
 Simply:
-1. Download and unzip the above link to a folder on your PC
-2. Run `serversetup.bat` (only need to run server setup batch file once)
-3. Run `d2-mapserver.exe` to start the map server
+1. Unzip to a folder on your PC, make sure the path does not have non-english characters
+2. Run `serversetup.bat` (only need to do once)
+3. Run `d2-mapserver.exe` wait for it to say `Running http://localhost:3002` 
 4. Launch D2R
-5. Run `d2r-map-v2.x.x.exe` (which is in the same folder as `d2-mapserver.exe`) to start the map hack
+5. Start a game with any _offline_ character.
+6. Run `d2r-map-v2.8.0-BETA.exe`
+7. The map hack should appear in your offline game.
+7. Exit your offline game session and now the MH should work online.
 
-If you get an error message saying it could not connect to the server try re-running d2r-map.exe
-If this didn't work for you, follow the more detailed guide below.
-
-If you have any problems in future you can run `serversetup.bat` again which will clear out any temp files.
+If you get an error message saying it could not connect to the server try running d2-mapserver.exe on it's own.
+If you are still having problems share your log.txt in the #help channel on discord.
 
 # Setting up from scratch
 
