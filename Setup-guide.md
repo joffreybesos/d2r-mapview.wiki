@@ -8,7 +8,7 @@ https://www.mediafire.com/file/7w3wl2ygirmf138/d2-mapserver-v11-full.zip/file (m
 
 Simply:
 1. Unzip to a folder on your PC, make sure the path does not have non-english characters
-2. Run `serversetup.bat` (only need to do once)
+2. Run `serversetup.bat` (only need to do once ever)
 3. Run `d2-mapserver.exe` wait for it to say `Running http://localhost:3002` 
 4. Launch D2R
 5. Start a game with any _offline_ character.
