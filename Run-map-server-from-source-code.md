@@ -8,7 +8,9 @@ If you have trouble running the map server (it just flashes the window) you can 
 - After installing it will show a cmd prompt and ask to press any key to continue, it will install Chocolatey
 
 ## 2. Download the source code bundle
+
 It will include the map server source code, it's dependencies, and the D2LoD game files.
+- Download this zip <https://mega.nz/file/FhdiEJgL#4G3gQIkcEOTEJCihb3HXBsLWVz-3v_l12MgwijanQsQ>
 - Extract the files to a folder on your PC
 - Run serversetup.bat and press any key once it finishes
 - Run startserver.bat
