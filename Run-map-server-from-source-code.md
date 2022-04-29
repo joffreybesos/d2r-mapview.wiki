@@ -12,7 +12,7 @@ It will include the map server source code, it's dependencies, and the D2LoD gam
 - Extract the files to a folder on your PC
 - Run serversetup.bat and press any key once it finishes
 - Run startserver.bat
-- If you get a firewall prompt click accept
+- If you get a firewall prompt click Allow
 
 ## 3. Test the map server
 Once it's running open this URL in your browser <http://localhost:3002/v1/map/12345/2/129/image?edge=true&isometric=true>
