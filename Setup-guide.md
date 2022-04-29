@@ -66,8 +66,7 @@ If your mapserver isn't running, then d2r-map should launch it for you.
 
 1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
 
-It means there's a problem with your d2-mapserver, try opening a command prompt and running d2-mapserver that way.  
-That will give you a more detailed error message.
+Try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>
 
 2. I get an error message `Public server is down permanently, please remove from settings.ini`
 
