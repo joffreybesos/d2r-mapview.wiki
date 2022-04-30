@@ -10,7 +10,7 @@ If you have trouble running the map server (it just flashes the window) you can 
 ## 2. Download the source code bundle
 
 It will include the map server source code, it's dependencies, and the D2LoD game files.
-- Download this zip <https://mega.nz/file/FhdiEJgL#4G3gQIkcEOTEJCihb3HXBsLWVz-3v_l12MgwijanQsQ>
+- Download this zip <https://mega.nz/file/J0NCXZrD#vTGJwMIcdq7ECyVXH-dH0JiYvyFadO8L_lW1RviayUg>
 - Extract the files to a folder on your PC
 - Run serversetup.bat and press any key once it finishes
 - Run startserver.bat
