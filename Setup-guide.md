@@ -25,6 +25,8 @@ There are two ways to run the map server, the easy way (this page) or using dock
 
 ## Setup map server (d2-mapserver.exe)
 
+Only follow this process if the quick start guide above didn't work, and the [run from source guide](https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code) didn't work.
+
 - Download the `d2-mapserver-vxxx.zip` from https://github.com/joffreybesos/d2-mapserver/releases/latest
 - Extract the zip file to it's own folder.
 - Download the D2 LoD game files
