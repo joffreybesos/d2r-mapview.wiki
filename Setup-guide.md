@@ -17,7 +17,7 @@ If you are still having problems share your log.txt in the #help channel on disc
 
 # Setting up from scratch
 
-This maphack has two programs - a map server (d2-mapserver.exe), and the map hack itself (d2r-map-v2.7.4.exe).
+This maphack has two programs - a map server (d2-mapserver.exe), and the map hack itself (d2r-map-v2.8.1.exe).
 You can host the mapserver on a different machine if you wish, but otherwise it's just a program that runs in the background.  
 The map server uses very little resources and you won't gain much performance by moving it onto another machine.  
 
@@ -27,7 +27,7 @@ There are two ways to run the map server, the easy way (this page) or using dock
 
 - Download the `d2-mapserver-vxxx.zip` from https://github.com/joffreybesos/d2-mapserver/releases/latest
 - Extract the zip file to it's own folder.
-- Download the D2 LoD game files - [zip download link](https://mega.nz/file/AhNDgIYY#fGM0RqANpqICodEARRToXbAXt1Yp3JVz5Dk1M8XlZNI).
+- Download the D2 LoD game files
 - Extract the zip file in your `d2-mapserver` folder, it should create a new folder called `game`  
     Your files should look like this:  
 ![gamefiles](https://user-images.githubusercontent.com/93067706/153535476-125b8e9d-87b8-4968-95ff-40b86d8d3833.png)
