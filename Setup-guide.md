@@ -21,7 +21,7 @@ This maphack has two programs - a map server (d2-mapserver.exe), and the map hac
 You can host the mapserver on a different machine if you wish, but otherwise it's just a program that runs in the background.  
 The map server uses very little resources and you won't gain much performance by moving it onto another machine.  
 
-There are two ways to run the map server, the easy way (this page) or using docker, see [DOCKERSERVER.md](https://github.com/joffreybesos/d2-mapserver/blob/master/DOCKERSERVER.md)
+Only follow this process if the quick start guide above didn't work, and the [run from source guide](https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code) didn't work.
 
 ## Setup map server (d2-mapserver.exe)
 
