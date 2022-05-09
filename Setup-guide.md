@@ -65,3 +65,7 @@ However you can still launch `d2-mapserver` yourself if you wish.
 5. Press Ctrl+O in game for options and Ctrl+H for help.
 
 If your mapserver isn't running, then d2r-map should launch it for you.
+
+# Troubleshooting
+
+Troubleshooting has moved to this page: <https://github.com/joffreybesos/d2r-mapview/wiki/Troubleshooting>
