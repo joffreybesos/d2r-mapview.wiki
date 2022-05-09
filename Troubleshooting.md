@@ -1,21 +1,15 @@
 ## Troubleshooting
 
-### Error messages from `d2r-map.exe`
-
 1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
 
 Try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>
 
-2. I get an error message `Public server is down permanently, please remove from settings.ini`
+2. I had the error `Could also not find d2-mapserver.exe to launch server`
 
-You are still configured to use the old public map server which has been taken down.  
-Delete your `settings.ini` file and try again, or at least remove the `baseUrl` setting from the file.
+Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please make sure you download the bundle zip in #get-started on discord.  
+You'll also find the same information in the (Setup Guide)[https://github.com/joffreybesos/d2r-mapview/wiki/Setup-guide]
 
-3. I had the error `Could also not find d2-mapserver.exe to launch server`
-
-Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please follow the setup instructions closer.
-
-4. `Timed out reading map from map server`
+3. `Timed out reading map from map server`
 
 Check that your map server is running by visiting <http://localhost:3002/v1/map/12345/2/117/image>   
 If you see a map image show up in your browser, then your map server is working.  
