@@ -2,8 +2,9 @@
 
 1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
 
-   Try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>  
    In user's temp folder `C:\Users\<username>\AppData\Local\Temp` or `%temp%`, and delete the folder `pkg` and it's contents. These are cached files.
+   If that doesn't work, try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>  
+
 
 2. I had message box saying `Could also not find d2-mapserver.exe to launch server`
 
