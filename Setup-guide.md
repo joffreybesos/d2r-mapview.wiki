@@ -3,7 +3,7 @@ If you have paid for this maphack you have been scammed!
 # Quick start
 
 I've created a zip file with _all_ the files you need in one bundle - the MH, map server and D2 LoD files.
-https://mega.nz/file/NsU0mD4Z#_wU5-sOQmzgEpDGGSJ89KJmNm-_87jyhdkhowXHC5bo
+https://mega.nz/file/RgMWSawQ#VvRFButtYj5nFDRm1fmpX1lLVM3aIRxdjXHTxd8pXgw
 https://www.mediafire.com/file/kbcn2o7pqs5n7jp/d2-mapserver-v14-full.zip/file (mirror)
 
 Simply:
