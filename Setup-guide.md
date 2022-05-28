@@ -9,9 +9,8 @@ https://www.mediafire.com/file/d1amapua5kf5jki/d2-mapserver-v14-full.zip/file (m
 Simply:
 1. Unzip to a folder on your PC, make sure the path does not have non-english characters
 2. Run `serversetup.bat` (only need to do once ever)
-3. Run `d2-mapserver.exe` and wait for it to say `Running http://localhost:3002`, but if a window just flashes, [follow this guide instead](https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code)
-4. Launch D2R
-6. Run `d2r-map-v2.8.1.exe`
+3. Launch D2R
+4. Run `d2r-map-v2.9.5.exe`
 
 If you are still having problems share your log.txt in the #help channel on discord.
 
