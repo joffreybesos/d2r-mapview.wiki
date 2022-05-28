@@ -8,7 +8,7 @@ https://www.mediafire.com/file/d1amapua5kf5jki/d2-mapserver-v14-full.zip/file (m
 
 Simply:
 1. Unzip to a folder on your PC, make sure the path does not have non-english characters
-2. Run `serversetup.bat` (only need to do once ever)
+2. Run `serversetup.exe` (only need to do once ever)
 3. Launch D2R
 4. Run `d2r-map-v2.9.5.exe`
 
