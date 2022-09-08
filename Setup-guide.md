@@ -10,9 +10,10 @@ Simply:
 1. Unzip to a folder on your PC, make sure the path does not have non-english characters
 2. Run `serversetup.exe` (only need to do once ever)
 3. Launch D2R
-4. Run `d2r-map-v2.9.19.exe`
+4. Run `d2r-map-v3.0.0.exe`
 
 If you are still having problems share your log.txt in the #help channel on discord.
+If you have an error with ServerSetup, sometimes the MH will work anyway, give it a try.
 
 # Running map server from source
 
