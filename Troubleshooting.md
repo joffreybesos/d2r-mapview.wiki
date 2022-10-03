@@ -1,21 +1,36 @@
 ## Troubleshooting
 
+### Basic process
+This tool is actually several tools in one - `d2r-map-vx.x.x` and `d2-mapserver.exe`.  
+d2-mapserver generates the map data from a copy of old D2Lod and does not interact with D2R in any way.  
+d2r-map draws everything from the screen and reads from D2R game memory.  
+
+If you are having problems the first thing to check is if your `d2-mapserver` is working.
+The easiest way to test is to open this URL http://localhost:3002/v1/map/12345/2/129/image?edge=true&isometric=true  
+If a map image displays then your map server is working correctly.
+If not refer to the mapserver troubleshooting below.
+
+If your map server is working, then you have a problem with d2r-map.exe. If you do please go to the #help channel on discord.  
+In the channel mention you have confirmed your mapserver is working, and share your `log.txt` which should exist alongside your d2r-map executable.
+
+### Specific errors
+
 1. When I run `ServerSetup.exe` I get an error.
 
-   Sometimes this error can actually be safely ignored and you can proceed to the next step.
-   If you are still having problems, execute `d2-mapserver.exe` (not d2r-map), you should see a black window pop up.
-   If you see `Error: listen EADDRINUSE: address already in use :::3002` then you have another copy of the mapserver already running.
-   If you see another error in that black window, refer to the mapserver section below.
+   Sometimes this error can actually be safely ignored and you can proceed to the next step.  
+   If you are still having problems, execute `d2-mapserver.exe` (not d2r-map), you should see a black window pop up.  
+   If you see `Error: listen EADDRINUSE: address already in use :::3002` then you have another copy of the mapserver already running.  
+   If you see another error in that black window, refer to the mapserver section below.  
 
 1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
 
-   In user's temp folder `C:\Users\<username>\AppData\Local\Temp` or `%temp%`, and delete the folder `pkg` and it's contents. These are cached files.
+   In user's temp folder `C:\Users\<username>\AppData\Local\Temp` or `%temp%`, and delete the folder `pkg` and it's contents. These are cached files.  
    If that doesn't work, try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>  
 
 2. I had message box saying `Could also not find d2-mapserver.exe to launch server`
 
    Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please make sure you download the bundle zip in #get-started on discord or from the setup-guide.  
-   You'll also find the same information in the [Setup Guide](https://github.com/joffreybesos/d2r-mapview/wiki/Setup-guide)
+   You'll also find the same information in the [Setup Guide](https://github.com/joffreybesos/d2r-mapview/wiki/Setup-guide)  
 
 ### Error messages running `d2-mapserver.exe`
 
