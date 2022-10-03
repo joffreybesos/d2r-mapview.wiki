@@ -1,14 +1,20 @@
 ## Troubleshooting
 
+1. When I run `ServerSetup.exe` I get an error.
+
+   Sometimes this error can actually be safely ignored and you can proceed to the next step.
+   If you are still having problems, execute `d2-mapserver.exe` (not d2r-map), you should see a black window pop up.
+   If you see `Error: listen EADDRINUSE: address already in use :::3002` then you have another copy of the mapserver already running.
+   If you see another error in that black window, refer to the mapserver section below.
+
 1. When I open `d2-mapserver.exe` a black window shows and quickly disappears.
 
    In user's temp folder `C:\Users\<username>\AppData\Local\Temp` or `%temp%`, and delete the folder `pkg` and it's contents. These are cached files.
    If that doesn't work, try following this guide instead <https://github.com/joffreybesos/d2r-mapview/wiki/Run-map-server-from-source-code>  
 
-
 2. I had message box saying `Could also not find d2-mapserver.exe to launch server`
 
-   Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please make sure you download the bundle zip in #get-started on discord.  
+   Your d2r-map.exe is not in the same folder as your d2-mapserver.exe, please make sure you download the bundle zip in #get-started on discord or from the setup-guide.  
    You'll also find the same information in the [Setup Guide](https://github.com/joffreybesos/d2r-mapview/wiki/Setup-guide)
 
 ### Error messages running `d2-mapserver.exe`
@@ -16,7 +22,7 @@
 1. You receive this error (or similar) on startup of the map server:
 
 	```
-	D2-mapserver beta v10 launching...
+	D2-mapserver beta v19 launching...
 	Cleaning up cache files...
 	Running test: bin/d2-map.exe D:\D2RMH\game --seed 12345 --difficulty 1 --map 1
 	Error generating map, here is a raw dump of the logs:
